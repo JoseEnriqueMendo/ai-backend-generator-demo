@@ -1,0 +1,5 @@
+google-cloud-aiplatform>=1.48.0
+google-auth>=2.29.0
+python-dotenv>=1.0.1
+vertexai>=1.38.0
+google-generativeai
